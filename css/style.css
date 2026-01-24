@@ -1,7 +1,7 @@
 @font-face {
     font-family: 'Roboto';
     src: url('../assets/fonts/Roboto-Regular.woff2') format('woff2'),
-        url('../assets/fonts/Roboto-Regular.woff') format('woff');
+    url('../assets/fonts/Roboto-Regular.woff') format('woff');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -10,7 +10,7 @@
 @font-face {
     font-family: 'Roboto';
     src: url('../assets/fonts/Roboto-Italic.woff2') format('woff2'),
-        url('../assets/fonts/Roboto-Italic.woff') format('woff');
+    url('../assets/fonts/Roboto-Italic.woff') format('woff');
     font-weight: normal;
     font-style: italic;
     font-display: swap;
@@ -19,7 +19,7 @@
 @font-face {
     font-family: 'Roboto';
     src: url('../assets/fonts/Roboto-Bold.woff2') format('woff2'),
-        url('../assets/fonts/Roboto-Bold.woff') format('woff');
+    url('../assets/fonts/Roboto-Bold.woff') format('woff');
     font-weight: bold;
     font-style: normal;
     font-display: swap;
@@ -52,7 +52,7 @@ body {
     background-color: #E2E8F0;
     grid-area: main;
     display: grid;
-    grid-template-columns: 2fr 1fr;
+    grid-template-columns: 3fr 1fr;
     padding: 20px 0px;
 }
 
@@ -70,10 +70,6 @@ body {
     font-weight: bold;
     font-size: 1.6rem;
     height: 50px;
-}
-
-.other {
-    background-color: green;
 }
 
 .card {
@@ -157,17 +153,60 @@ body {
 .box {
     border: 1px solid #E2E8F0;
     border-radius: 10px;
-    padding: 30px;
+    padding: 15px 30px;
     box-shadow: 5px 5px 0.4em grey;
     background-color: white;
+}
+
+.trending > .box {
+    padding: 15px 20px;
 }
 
 .news-header {
     font-weight: bold;
     font-size: 1.1rem;
+    padding-top: 15px;
 }
 
 .news-text {
     font-size: 0.9rem;
-    opacity: 0.7;;
+    opacity: 0.7;
+    padding-bottom: 15px;
+}
+
+.news {
+    border-bottom: 2px solid #E2E8F0;
+}
+
+.news:last-child {
+    border: 0;
+}
+
+.announcements {
+    padding-bottom: 50px;
+}
+
+.trend {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas:
+    "picture text1"
+    "picture text2";
+    column-gap: 10px;
+    padding: 10px 0;
+}
+
+.at {
+    grid-area: text1;
+}
+
+.trend-name {
+    grid-area: text2;
+    opacity: 0.7;
+}
+
+.avatar {
+    grid-area: picture;
+    justify-self: center;
 }
