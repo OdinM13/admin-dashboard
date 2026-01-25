@@ -45,7 +45,10 @@ body {
 
 .header {
     background-color: white;
+    border: 0;
     grid-area: header;
+    box-shadow: 5px 5px 0.4em grey;
+    z-index: 1;
 }
 
 .main {
@@ -214,6 +217,7 @@ body {
 .header {
     display: flex;
     flex-direction: column;
+    justify-content: space-around;
     padding: 20px 60px;
 }
 
@@ -249,7 +253,7 @@ body {
 
 .searchbar {
     background-color: #E2E8F0;
-    border-bottom: 2px solid #E2E8F0;
+    border: 2px solid #E2E8F0;
     border-radius: 50px;
     height: 40px;
     min-width: 150px;
@@ -263,4 +267,48 @@ body {
 .header-account-name {
     font-weight: bold;
     font-size: 1.4rem;
+}
+
+.buttons {
+    display: flex;
+    column-gap: 20px;
+}
+
+.button {
+    background-color: #1992D4;
+    color: white;
+    font-weight: bold;
+    font-size: 1.3rem;
+    border: 2px solid #1992D4;
+    border-radius: 50px;
+    padding: 5px 40px;
+}
+
+.greetings {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: 1fr 1fr;
+    column-gap: 20px;
+    grid-template-areas:
+        "avatar greeting"
+        "avatar name";
+}
+
+.greetings-avatar {
+    grid-area: avatar;
+    align-self: center;
+}
+
+.greetings-text {
+    grid-area: greeting;
+    font-size: 1.1rem;
+    font-weight: bold;
+    align-self: center;
+}
+
+.greetings-name {
+    grid-area: name;
+    font-size: 1.6rem;
+    font-weight: bold;
+    align-self: start;
 }
