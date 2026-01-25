@@ -210,3 +210,57 @@ body {
     grid-area: picture;
     justify-self: center;
 }
+
+.header {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 60px;
+}
+
+.first-row,
+.second-row,
+.search,
+.header-account {
+    display: flex;
+    align-items: center;
+}
+
+.first-row,
+.second-row {
+    justify-content: space-between;
+}
+
+.first-row {
+    column-gap: 125px;
+}
+
+.search,
+.header-account {
+    column-gap: 30px;
+}
+
+.search {
+    flex-grow: 1;
+}
+
+.search > img {
+    max-width: 30px;
+}
+
+.searchbar {
+    background-color: #E2E8F0;
+    border-bottom: 2px solid #E2E8F0;
+    border-radius: 50px;
+    height: 40px;
+    min-width: 150px;
+    flex-grow: 1;
+}
+
+.header-icons {
+    opacity: 0.7;
+}
+
+.header-account-name {
+    font-weight: bold;
+    font-size: 1.4rem;
+}
